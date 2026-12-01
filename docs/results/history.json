@@ -1,0 +1,32 @@
+{
+  "rows": 30000,
+  "history": {
+    "before": {
+      "seq": 30000,
+      "visible_rows": 30000,
+      "ms_p50": 12.028,
+      "ms_p99": 14.885
+    },
+    "during": {
+      "seq": 30009,
+      "visible_rows": 30000,
+      "ms_p50": 12.155,
+      "ms_p99": 14.395
+    },
+    "cutover": {
+      "seq": 30017,
+      "visible_rows": 30000,
+      "ms_p50": 12.275,
+      "ms_p99": 16.133
+    },
+    "after": {
+      "seq": 30018,
+      "visible_rows": 30001,
+      "ms_p50": 13.182,
+      "ms_p99": 27.895
+    }
+  },
+  "history_count_only_ms_p50": 2.28,
+  "routed_point_read_ms_p50": 0.0088,
+  "routed_full_scan_ms_p50": 10.18
+}
